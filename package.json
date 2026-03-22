@@ -1,0 +1,9 @@
+{
+  "name": "practica-csv-a-json",
+  "version": "1.0.0",
+  "description": "Practica de Node.js para leer un CSV con fs y generar un JSON.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  }
+}
